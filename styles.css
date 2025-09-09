@@ -925,3 +925,31 @@ footer {
   }
 
 }
+
+@media (max-width: 740px) {
+  /* Secondary Navigation Tablet */
+  .secondary-nav {
+    flex-direction: column;
+    gap: 15px;
+    padding: 15px 20px;
+  }
+
+  .secondary-nav-left,
+  .secondary-nav-right {
+    justify-content: center;
+    width: 100%;
+  }
+
+  .secondary-nav .social-links-grid {
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 600px) {
+  /* Secondary Navigation Mobile */
+  .secondary-nav {
+    padding: 10px 15px;
+  }
+}
